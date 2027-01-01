@@ -18,7 +18,7 @@ Proyek ini dibuat untuk memenuhi tugas/latihan **Praktikum Mobile** di Program S
 
 | Layar Obrolan Awal | Obrolan (Markdown & Kode) | Pengaturan API Keys (BYOK) |
 | :---: | :---: | :---: |
-| <img src="./assets/screenshots/chat-empty.png" alt="Layar Obrolan Awal" width="240" /> | <img src="./assets/screenshots/chat-markdown.png" alt="Obrolan Markdown dan Blok Kode" width="240" /> | <img src="./assets/screenshots/settings.png" alt="Pengaturan API Keys BYOK" width="240" /> |
+| <img src="./assets/screenshots/chat-empty.jpeg" alt="Layar Obrolan Awal" width="240" /> | <img src="./assets/screenshots/chat-markdown.jpeg" alt="Obrolan Markdown dan Blok Kode" width="240" /> | <img src="./assets/screenshots/settings.jpeg" alt="Pengaturan API Keys BYOK" width="240" /> |
 | *Tampilan awal dengan pemilih 3 provider AI gratis.* | *Balasan AI format Markdown lengkap dengan tombol Salin.* | *Pengelolaan API Key terenkripsi di `expo-secure-store`.* |
 
 ---
