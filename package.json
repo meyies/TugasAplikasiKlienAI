@@ -3,13 +3,26 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.129",
+    "@ai-sdk/google": "^4.0.150",
+    "@ai-sdk/openai": "^4.0.145",
+    "@stardazed/streams-text-encoding": "^1.0.2",
+    "@ungap/structured-clone": "^1.4.1",
+    "ai": "^7.1.23",
     "expo": "~58.1.5",
+    "expo-clipboard": "~58.0.4",
+    "expo-secure-store": "~58.0.4",
+    "expo-sqlite": "~58.0.20",
     "expo-status-bar": "~58.0.6",
+    "punycode": "^2.3.1",
     "react": "19.3.0",
-    "react-native": "0.88.2"
+    "react-native": "0.88.2",
+    "react-native-markdown-display": "^7.0.2",
+    "react-native-safe-area-context": "~5.11.1"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
+    "@types/ungap__structured-clone": "^1.2.0",
     "typescript": "~6.0.3"
   },
   "scripts": {
