@@ -14,6 +14,15 @@ Proyek ini dibuat untuk memenuhi tugas/latihan **Praktikum Mobile** di Program S
 
 ---
 
+## 🖼️ Tampilan Aplikasi
+
+| Layar Obrolan Awal | Obrolan (Markdown & Kode) | Pengaturan API Keys (BYOK) |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/chat-empty.png" alt="Layar Obrolan Awal" width="240" /> | <img src="./assets/screenshots/chat-markdown.png" alt="Obrolan Markdown dan Blok Kode" width="240" /> | <img src="./assets/screenshots/settings.png" alt="Pengaturan API Keys BYOK" width="240" /> |
+| *Tampilan awal dengan pemilih 3 provider AI gratis.* | *Balasan AI format Markdown lengkap dengan tombol Salin.* | *Pengelolaan API Key terenkripsi di `expo-secure-store`.* |
+
+---
+
 ## ✨ Fitur Utama
 
 - **Multi-Model Gratis dalam Satu Antarmuka** — Beralih cepat antara **Google Gemini**, **GroqCloud**, dan **OpenRouter** melalui *pill selector* di bagian atas layar chat.
@@ -60,6 +69,11 @@ Proyek ini dibuat untuk memenuhi tugas/latihan **Praktikum Mobile** di Program S
 
 ```text
 ai-client-app/
+├── assets/
+│   └── screenshots/
+│       ├── chat-empty.png        # Screenshot layar obrolan awal
+│       ├── chat-markdown.png     # Screenshot balasan Markdown & blok kode
+│       └── settings.png          # Screenshot layar pengaturan API Keys
 ├── src/
 │   ├── components/
 │   │   └── MarkdownMessage.tsx   # Renderer Markdown + blok kode & tombol Salin
@@ -83,21 +97,6 @@ ai-client-app/
 ├── tsconfig.json                 # Konfigurasi TypeScript
 └── README.md                     # Dokumentasi proyek
 ```
-
----
-
-## 🖼️ Tampilan Aplikasi
-
-<!--
-Setelah mengambil screenshot asli dari Expo Go, simpan ke folder assets/screenshots/
-lalu hapus tanda komentar HTML ini:
-
-| Layar Obrolan (Markdown & Code) | Pengaturan API Keys (BYOK) |
-| :---: | :---: |
-| <img src="./assets/screenshots/chat.png" alt="Layar Obrolan" width="280" /> | <img src="./assets/screenshots/settings.png" alt="Pengaturan API Keys" width="280" /> |
--->
-
-*Tambahkan tangkapan layar aplikasi dari Expo Go ke dalam folder `assets/screenshots/` untuk menampilkan preview UI di bagian ini.*
 
 ---
 
